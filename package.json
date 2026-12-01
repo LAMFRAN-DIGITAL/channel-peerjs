@@ -25,20 +25,29 @@
     "wrtc": "^0.4.7"
   },
   "devDependencies": {
-    "@playwright/test": "^1.51.1",
-    "@types/chai": "^5.2.0",
+    "@playwright/test": "^1.65.1",
+    "@types/chai": "^5.2.3",
     "@types/mocha": "^10.0.10",
-    "@types/node": "^22.13.10",
-    "chai": "^5.2.0",
+    "@types/node": "^26.6.11",
+    "chai": "^6.3.0",
     "http-server": "^14.1.1",
-    "mocha": "^10.8.2",
-    "playwright": "^1.51.1",
-    "prettier": "^3.5.3",
-    "ts-loader": "^9.5.2",
-    "tsx": "^4.19.3",
-    "typescript": "^5.8.2",
-    "webpack": "^5.98.0",
-    "webpack-cli": "^6.0.1"
+    "mocha": "^12.0.3",
+    "playwright": "^1.65.1",
+    "prettier": "^3.10.1",
+    "ts-loader": "^9.6.2",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.1"
   },
-  "packageManager": "pnpm@9.7.0+sha512.dc09430156b427f5ecfc79888899e1c39d2d690f004be70e05230b72cb173d96839587545d09429b55ac3c429c801b4dc3c0e002f653830a420fa2dd4e3cf9cf"
+  "packageManager": "pnpm@9.7.0+sha512.dc09430156b427f5ecfc79888899e1c39d2d690f004be70e05230b72cb173d96839587545d09429b55ac3c429c801b4dc3c0e002f653830a420fa2dd4e3cf9cf",
+  "pnpm": {
+    "overrides": {
+      "pbkdf2": ">=3.1.7",
+      "sha.js": ">=2.4.12",
+      "bn.js": ">=5.2.3",
+      "minimatch": ">=11.0.1",
+      "glob": ">=14.0.6"
+    }
+  }
 }
